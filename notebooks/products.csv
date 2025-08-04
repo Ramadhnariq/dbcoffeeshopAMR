@@ -1,0 +1,19 @@
+product_id,product_name,category_id,unit_price
+101,Kopi Telur,1,15000
+102,Kopi Kelaga Khas Vietnam,1,17000
+103,Kopi Vietnam Drip,1,15000
+104,Kopi Butter,1,15000
+105,Kopi Susu Kampung,1,10000
+106,Kopi Coklat,1,17000
+107,Es Kopi Susu,1,13000
+108,Es Kopi Hitam,1,9000
+109,Es Kopi Hitam Pake Lemon,1,12000
+110,Drip Bag Coffee,1,19000
+201,Matcha Latte,2,35000
+202,Chocolate,2,38000
+203,Lemon Tea,2,28000
+204,Red Velvet Latte,2,37000
+301,Croissant,3,20000
+302,Brownies,3,25000
+303,Sandwich,3,30000
+304,Cheese Cake,3,35000
